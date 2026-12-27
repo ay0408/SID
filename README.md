@@ -37,7 +37,7 @@ In addition, we should also consider the convergence of the variance of the nois
 
 ## Note
 
-For details of our methods and discussion, please see our paper entitled "Smooth Indistinguishable Distributions for Differentially Private Mechanisms".
+For details of our methods and discussion, please see our paper entitled "Smooth Indistinguishable Distributions for Differentially Private Mechanisms" (https://doi.org/10.48550/arXiv.2612.31386).
 
 ### Contact
 Akito Yamamoto
