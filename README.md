@@ -1,6 +1,6 @@
 # $(\epsilon,\beta)$-Smooth Indistinguishable Distributions
 
-We propose $(\epsilon,\beta)$-smooth indistinguishable distributions, a novel family of probability distributions for $\epsilon$-differentially private mechanisms. **The idea enables the unified and more flexible constructions of global sensitivity- and smooth sensitivity-based mechanisms for the general $d$-dimensinal cases.**
+We propose $(\epsilon,\beta)$-smooth indistinguishable distributions, a novel family of probability distributions for $\epsilon$-differentially private mechanisms. **The idea enables the unified and more flexible constructions of global sensitivity- and smooth sensitivity-based mechanisms for the general $d$-dimensional cases.**
 
 This page provides the results showing that the proposed distributions can significantly reduce the (expected) noise amount compared to existing basic distributions, including the Laplace distribution and $(\alpha,\beta)$-admissible distributions, which have been well-discussed also for various tasks other than numeric query. 
 
